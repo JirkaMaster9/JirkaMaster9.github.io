@@ -67,7 +67,32 @@ nav ul {
 }
 
 @media (prefers-contrast: more) {
-  /* TODO */
+  :root {
+    --text: #000000;
+    --bg: #ffffff;
+    --link: #00008b;
+  }
+
+  body {
+    background-image: none;
+  }
+
+  a {
+    text-decoration: underline;
+  }
+
+  th,
+  td {
+    border: 0.125rem solid var(--text);
+  }
+}
+
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  :root {
+    --text: #ffffff;
+    --bg: #000000;
+    --link: #9ecbff;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
