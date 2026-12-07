@@ -1,3 +1,7 @@
+:focus-visible {
+  outline: 0.1875rem solid #b3261e;
+}
+
 @media (min-width: 40em) {
   /* TODO */
 }
