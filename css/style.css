@@ -12,16 +12,35 @@ img {
   height: auto;
 }
 
+nav ul {
+  padding: 0;
+  list-style: none;
+}
+
 @media (min-width: 40em) {
-  /* TODO */
+  nav ul {
+    display: flex;
+    gap: 1rem;
+  }
 }
 
 @media (min-width: 60em) {
-  /* TODO */
+  #projekty {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+  }
+
+  #projekty h2 {
+    grid-column: 1 / -1;
+  }
 }
 
 @media (min-width: 80em) {
-  /* TODO */
+  body {
+    max-width: 70rem;
+    margin: 1rem auto;
+  }
 }
 
 @media (prefers-color-scheme: dark) {
