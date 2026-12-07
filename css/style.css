@@ -4,6 +4,8 @@
   --bg: #ffffff;
   --link: #1d5fa8;
   --focus: #b3261e;
+  --card: rgb(235 235 235 / 0.7);
+  --card-solid: #ebebeb;
 }
 
 :focus-visible {
@@ -36,6 +38,9 @@ html {
 }
 
 .card {
+  padding: 1rem;
+  background-color: var(--card);
+  backdrop-filter: blur(0.5rem);
   animation: objeveni 0.5s ease-out;
 }
 
@@ -86,6 +91,8 @@ a:hover {
     --bg: #121212;
     --link: #8ab4f8;
     --focus: #ff8a80;
+    --card: rgb(45 45 45 / 0.7);
+    --card-solid: #2d2d2d;
   }
 }
 
@@ -133,7 +140,10 @@ a:hover {
 }
 
 @media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+  .card {
+    background-color: var(--card-solid);
+    backdrop-filter: none;
+  }
 }
 
 @media (forced-colors: active) {
