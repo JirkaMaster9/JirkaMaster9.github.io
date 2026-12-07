@@ -6,6 +6,7 @@
   --focus: #b3261e;
   --card: rgb(235 235 235 / 0.7);
   --card-solid: #ebebeb;
+  --line: #b0b0b0;
 }
 
 :focus-visible {
@@ -36,6 +37,29 @@ nav ul {
 nav a {
   display: inline-block;
   padding: 0.25rem 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+caption {
+  padding-bottom: 0.5rem;
+  font-weight: 700;
+  text-align: left;
+}
+
+th,
+td {
+  padding: 0.5rem 0.75rem;
+  border-bottom: 0.0625rem solid var(--line);
+  text-align: left;
+}
+
+thead th {
+  border-bottom-width: 0.125rem;
+  background-color: var(--card-solid);
 }
 
 html {
@@ -98,6 +122,7 @@ a:hover {
     --focus: #ff8a80;
     --card: rgb(45 45 45 / 0.7);
     --card-solid: #2d2d2d;
+    --line: #5a5a5a;
   }
 }
 
