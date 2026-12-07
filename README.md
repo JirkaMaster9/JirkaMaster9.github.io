@@ -1,5 +1,9 @@
 # Osobní stránka
 
+Osobní stránka Jiřího Kolínka s krátkým představením, projekty (hra v Godotu, doplněk pro Meteor Client a nastavení Linuxu), přehledem dovedností a kontaktem. Stránka je napsaná v čistém HTML a CSS a splňuje WCAG 2.2 na úrovni AA.
+
+Nasazená verze: https://jirkamaster9.github.io/
+
 ## Media rules
 
 | Pravidlo | Co se mění a proč |
