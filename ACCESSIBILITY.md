@@ -7,7 +7,7 @@ a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`)
 
 | Nástroj | Před opravami | Po opravách |
 | --- | --- | --- |
-| Lighthouse (Accessibility) | 95 (malé klikací plochy v navigaci) | TODO |
+| Lighthouse (Accessibility) | 95 (malé klikací plochy v navigaci) | 100 |
 | WAVE (Errors a Contrast Errors) | 0 Errors, 0 Contrast Errors | 0 Errors, 0 Contrast Errors |
 | Test klávesnicí | Všechny odkazy dostupné, fokus viditelný | Všechny odkazy dostupné, fokus viditelný |
 
