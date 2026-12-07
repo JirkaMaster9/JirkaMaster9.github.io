@@ -33,6 +33,11 @@ nav ul {
   list-style: none;
 }
 
+nav a {
+  display: inline-block;
+  padding: 0.25rem 0;
+}
+
 html {
   scroll-behavior: smooth;
 }
