@@ -31,6 +31,29 @@ nav ul {
   list-style: none;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
+.card {
+  animation: objeveni 0.5s ease-out;
+}
+
+@keyframes objeveni {
+  from {
+    opacity: 0;
+    transform: translateY(1rem);
+  }
+}
+
+a {
+  transition: color 0.2s;
+}
+
+a:hover {
+  color: var(--text);
+}
+
 @media (min-width: 40em) {
   nav ul {
     display: flex;
@@ -96,7 +119,17 @@ nav ul {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  /* TODO */
+  html {
+    scroll-behavior: auto;
+  }
+
+  .card {
+    animation: none;
+  }
+
+  a {
+    transition: none;
+  }
 }
 
 @media (prefers-reduced-transparency: reduce) {
