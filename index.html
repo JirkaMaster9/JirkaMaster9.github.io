@@ -5,15 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- TODO (tmavý režim): po přidání tmavého schématu změňte content na "light dark" -->
   <meta name="color-scheme" content="light">
-  <title>TODO: Jméno Příjmení – osobní stránka</title>
+  <title>Jiří Kolínek – osobní stránka</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <a class="skip-link" href="#obsah">Přejít na obsah</a>
 
   <header class="site-header">
-    <h1>TODO: Jméno Příjmení</h1>
-    <p>TODO: jedna věta o vás.</p>
+    <h1>Jiří Kolínek</h1>
+    <p>Student se zájmem o programování, módy do Minecraftu a vývoj her.</p>
     <nav aria-label="Hlavní navigace">
       <ul>
         <li><a href="#o-mne">O mně</a></li>
@@ -28,25 +28,48 @@
 
     <section id="o-mne" class="card" aria-labelledby="o-mne-nadpis">
       <h2 id="o-mne-nadpis">O mně</h2>
-      <!-- TODO: vložte fotku nebo obrázek do složky img/, odkomentujte řádek níže
-           a vyplňte výstižný alt (u čistě dekorativního obrázku alt prázdný):
-      -->
-      <p>TODO: pár vět o vás.</p>
+      <p>Jmenuji se Jirka a nejvíc mě baví zjišťovat, jak věci fungují uvnitř.
+        Začínal jsem u Minecraftu, do kterého dnes píšu vlastní módy v Javě.
+        Kromě toho vyvíjím vlastní hru v enginu Godot.</p>
+      <p>Na větších projektech spolupracuji s AI asistentem Claude. Společně
+        navrhujeme řešení, Claude napíše velkou část kódu a já ho testuji,
+        upravuji a rozhoduji o výsledné podobě.</p>
     </section>
 
     <section id="projekty" aria-labelledby="projekty-nadpis">
       <h2 id="projekty-nadpis">Projekty</h2>
-      <!-- TODO: alespoň tři položky, každá s obrázkem. Zkopírujte celý prvek article a upravte ho. -->
       <article class="card">
-        <h3>TODO: název projektu</h3>
-        <p>TODO: stručný popis projektu.</p>
+        <img src="img/magic-slime.png" alt="Ikona hry: červený sliz s čarodějnickým kloboukem" width="160" height="160">
+        <h3>Magic Slime – hra v Godotu</h3>
+        <p>Multiplayerová hra pro mobil i počítač vytvořená v Godotu 4. Hráči
+          ovládají kouzelné slize, před zápasem si vyberou karty kouzel a potom
+          spolu bojují na jedné z více než 20 map. Hrát se dá proti botům nebo
+          s přáteli přes místní síť.</p>
+        <p><strong>Vytvořeno ve spolupráci s AI Claude.</strong></p>
+      </article>
+
+      <article class="card">
+        <img src="img/cpvp-addon.svg" alt="Pixelový meteor, symbol Meteor Clientu" width="160" height="160">
+        <h3>CPvP.cc addon pro Meteor Client</h3>
+        <p>Doplněk do Meteor Clientu pro Minecraft 1.21 zaměřený na crystal PvP,
+          napsaný v Javě. Obsahuje přes deset vlastních modulů, například upravené
+          verze AutoCrystal, Surround a KillAura.</p>
+        <p><strong>Vytvořeno ve spolupráci s AI Claude.</strong></p>
+      </article>
+
+      <article class="card">
+        <img src="img/linux-terminal.svg" alt="Okno terminálu s příkazovým řádkem" width="160" height="160">
+        <h3>Vlastní nastavení Linuxu</h3>
+        <p>Systém si nastavuji podle svých potřeb. Například terminál st
+          od projektu suckless jsem si sestavil ze zdrojového kódu a upravil.</p>
+        <p><strong>Vytvořeno ve spolupráci s AI Claude.</strong></p>
       </article>
     </section>
 
     <section id="dovednosti" aria-labelledby="dovednosti-nadpis">
       <h2 id="dovednosti-nadpis">Dovednosti</h2>
       <table>
-        <caption>TODO: popisek tabulky</caption>
+        <caption>Přehled mých dovedností</caption>
         <thead>
           <tr>
             <th scope="col">Dovednost</th>
@@ -55,8 +78,28 @@
         </thead>
         <tbody>
           <tr>
-            <th scope="row">TODO: dovednost</th>
-            <td>TODO: úroveň</td>
+            <th scope="row">Java</th>
+            <td>Středně pokročilý</td>
+          </tr>
+          <tr>
+            <th scope="row">Módy do Minecraftu (Fabric, Meteor Client)</th>
+            <td>Středně pokročilý</td>
+          </tr>
+          <tr>
+            <th scope="row">Godot a GDScript</th>
+            <td>Začátečník</td>
+          </tr>
+          <tr>
+            <th scope="row">Linux</th>
+            <td>Začátečník</td>
+          </tr>
+          <tr>
+            <th scope="row">HTML a CSS</th>
+            <td>Začátečník</td>
+          </tr>
+          <tr>
+            <th scope="row">Git a GitHub</th>
+            <td>Začátečník</td>
           </tr>
         </tbody>
       </table>
@@ -65,15 +108,15 @@
     <section id="kontakt" class="card" aria-labelledby="kontakt-nadpis">
       <h2 id="kontakt-nadpis">Kontakt</h2>
       <address>
-        <!-- TODO: e-mail jako odkaz (mailto:), případně město nebo odkaz na profil -->
-        <p>E-mail: <a href="mailto:TODO">TODO</a></p>
+        <p>E-mail: <a href="mailto:jirkakolinek4@gmail.com">jirkakolinek4@gmail.com</a></p>
+        <p>GitHub: <a href="https://github.com/JirkaMaster9">github.com/JirkaMaster9</a></p>
       </address>
     </section>
 
   </main>
 
   <footer>
-    <p>© TODO: rok a jméno</p>
+    <p>© 2026 Jiří Kolínek</p>
   </footer>
 </body>
 </html>
