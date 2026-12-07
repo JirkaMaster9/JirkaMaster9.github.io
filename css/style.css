@@ -87,6 +87,14 @@ nav ul {
   }
 }
 
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  :root {
+    --text: #ffffff;
+    --bg: #000000;
+    --link: #9ecbff;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   /* TODO */
 }
