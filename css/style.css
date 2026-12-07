@@ -1,10 +1,24 @@
+:root {
+  color-scheme: light dark;
+  --text: #1f2328;
+  --bg: #ffffff;
+  --link: #1d5fa8;
+  --focus: #b3261e;
+}
+
 :focus-visible {
-  outline: 0.1875rem solid #b3261e;
+  outline: 0.1875rem solid var(--focus);
 }
 
 body {
   margin: 1rem;
   font-size: 1rem;
+  color: var(--text);
+  background-color: var(--bg);
+}
+
+a {
+  color: var(--link);
 }
 
 img {
@@ -45,7 +59,10 @@ nav ul {
 
 @media (prefers-color-scheme: dark) {
   :root {
-    /* TODO */
+    --text: #e6e6e6;
+    --bg: #121212;
+    --link: #8ab4f8;
+    --focus: #ff8a80;
   }
 }
 
